@@ -1,0 +1,14 @@
+# Binary
+/server
+/xxnotify
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
